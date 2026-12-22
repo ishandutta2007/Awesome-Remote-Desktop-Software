@@ -183,6 +183,11 @@ A rich collection of self-hosted, sovereign, and privacy-respecting remote deskt
 - **Key Features**: Explicit attended support system requiring customer approval via 6-digit session codes, integrated two-way voice chat, remote terminal, and complete audit logging.
 - **License**: GPL-3.0
 
+### 25. [Aglit](https://github.com/Aglit-AI/monorepo) [![GitHub_Stars](https://img.shields.io/github/stars/Aglit-AI/monorepo?style=social&color=white)](https://github.com/Aglit-AI/monorepo/stargazers)
+- **Primary Protocol**: Encrypted relay with access checked on each device; a self-hosted server on a Tailscale tailnet is in preview.
+- **Key Features**: Open-core remote desktop for teams and their AI agents. Open shared Macs and Windows PCs from a browser, the iOS and Android app or the CLI, and let agents work on them while a person watches and takes over.
+- **License**: AGPL-3.0 (apps, Console, server), Apache-2.0 (CLI, SDK, clients), commercial licence for `ee/`
+
 ---
 
 ## 🛠️ Architectural Comparison & Selection Matrix
